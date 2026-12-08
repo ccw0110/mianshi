@@ -1,0 +1,31 @@
+# Local credentials (only the example is shareable)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments, caches and build outputs
+.venv/
+venv/
+.build-cloud/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+.test-tmp/
+.test-index.json
+.test-env-settings
+*.py[cod]
+
+# Personal knowledge, uploads, history and temporary files
+/data/
+/outputs/
+/logs/
+/tmp/
+/work/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

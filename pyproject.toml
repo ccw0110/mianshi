@@ -1,0 +1,10 @@
+[project]
+name = "interview-assistant"
+version = "0.1.0"
+description = "Windows system-audio and microphone interview assistant powered by Bailian Realtime ASR and DeepSeek"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
